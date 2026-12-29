@@ -1,0 +1,22 @@
+# Local configuration may name your VM and guest account. Keep it out of git.
+config.json
+config.local.json
+*.local.json
+.env
+.env.*
+guest-password.txt
+*.password
+secrets/
+credentials/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/

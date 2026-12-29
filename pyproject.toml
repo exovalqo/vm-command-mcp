@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vm-command-mcp"
+version = "0.1.0"
+description = "MCP server for running shell commands inside one VirtualBox guest VM via Guest Control (command-only, headless)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+vm-command-mcp = "vm_command_mcp.cli:main"
+
+[tool.setuptools]
+packages = ["vm_command_mcp"]

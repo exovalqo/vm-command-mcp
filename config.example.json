@@ -1,0 +1,16 @@
+{
+  "vm": "MyVM",
+  "guest_os": "windows",
+  "guest_username": "User",
+  "guest_domain": null,
+  "guest_password_env": "VM_COMMAND_MCP_GUEST_PASSWORD",
+  "guest_password_file": null,
+  "vboxmanage_path": "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+  "default_timeout_seconds": 60,
+  "max_timeout_seconds": 600,
+  "start_wait_seconds": 90,
+  "stop_wait_seconds": 45,
+  "max_output_chars": 20000,
+  "host_timeout_grace_seconds": 15,
+  "output_encoding": "auto"
+}
